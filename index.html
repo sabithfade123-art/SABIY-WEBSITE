@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creator Portfolio & Mini Game</title>
+    <!-- Tailwind CSS CDN for styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        darkBg: '#050505',
+                        cardBg: '#0d0d0e',
+                        neonCyan: '#00f2fe',
+                        neonPurple: '#4facfe',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom glowing animation effects */
+        .glow-border {
+            box-shadow: 0 0 15px rgba(0, 242, 254, 0.2);
+        }
+        .glow-border:hover {
+            box-shadow: 0 0 25px rgba(0, 242, 254, 0.45);
+        }
+        body {
+            background-color: #050505;
+            color: #ffffff;
+        }
+    </style>
+</head>
+<body class="font-sans antialiased selection:bg-neonCyan selection:text-black">
+
+    <!-- NAVIGATION BAR -->
+    <nav class="fixed top-0 left-0 w-full z-50 bg-darkBg/70 backdrop-blur-md border-b border-white/5 px-6 py-4 flex justify-between items-center">
+        <div class="text-xl font-black tracking-wider text-transparent bg-clip-text bg-gradient-to-r from-white to-gray-400">
+            MY.BRAND
+        </div>
+        <a href="#discord" class="bg-white/10 hover:bg-white/20 text-white text-xs font-bold px-4 py-2 rounded-full border border-white/10 transition-all duration-300">
+            Join Discord
+        </a>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <header class="pt-32 pb-16 px-4 flex flex-col items-center text-center max-w-3xl mx-auto">
+        <!-- Floating Sub-badge -->
+        <span class="text-[10px] tracking-[0.3em] text-neonCyan uppercase font-bold mb-6 block border border-neonCyan/30 bg-neonCyan/5 px-3 py-1 rounded-full">
+            Content Creator &bull; Streamer &bull; Developer
+        </span>
+
+        <!-- Profile Avatar with Gradient Border Aura -->
+        <div class="relative w-28 h-28 rounded-full p-1 bg-gradient-to-tr from-neonCyan to-neonPurple shadow-[0_0_20px_rgba(0,242,254,0.3)] mb-6">
+            <div class="w-full h-full bg-cardBg rounded-full flex items-center justify-center overflow-hidden">
+                <!-- Replace with your image link or leave standard icon -->
+                <span class="text-3xl">🔥</span> 
+            </div>
+        </div>
+
+        <!-- Main Heading -->
+        <h1 class="text-4xl md:text-6xl font-black tracking-tight mb-4 uppercase">
+            YOUR NAME
+        </h1>
+        <p class="text-xs tracking-widest text-gray-400 uppercase mb-4">Streamer &bull; Gamer &bull; Vlogger</p>
+
+        <!-- Bio Details -->
+        <p class="text-gray-400 text-sm md:text-base max-w-md leading-relaxed mb-8">
+            Hi, I am a content creator and digital builder who enjoys engineering communities through active gaming, live streaming, and engaging web assets.
+        </p>
+
+        <!-- CTA Buttons -->
+        <div class="flex flex-wrap gap-4 justify-center">
+            <a href="#youtube" class="flex items-center gap-2 bg-gradient-to-r from-neonCyan to-neonPurple text-black font-bold text-xs px-6 py-3 rounded-lg shadow-lg hover:brightness-110 transition-all">
+                ▶ Watch on YouTube
+            </a>
+            <a href="#game-section" class="flex items-center gap-2 bg-white/5 border border-white/10 text-white font-bold text-xs px-6 py-3 rounded-lg hover:bg-white/10 transition-all">
+                🎮 Play Flappy Game
+            </a>
+        </div>
+    </header>
+
+    <!-- SOCIAL MEDIA CARDS GRID -->
+    <main class="max-w-5xl mx-auto px-6 py-12">
+        <div class="mb-8">
+            <span class="text-[10px] tracking-widest text-neonCyan font-bold uppercase block mb-1">Connect</span>
+            <h2 class="text-xl font-extrabold tracking-tight">Find Me Online</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+            <!-- Card 1: YouTube -->
+            <div class="bg-cardBg border border-white/5 rounded-xl p-6 glow-border transition-all duration-300 group cursor-pointer">
+                <div class="text-gray-500 text-[10px] tracking-wider uppercase font-bold mb-1">YouTube</div>
+                <h3 class="text-white font-bold text-lg group-hover:text-neonCyan transition-colors">@YourChannel</h3>
+                <p class="text-xs text-gray-400 mt-2 leading-relaxed">Streams, tech vlogs, and custom development showcases weekly.</p>
+            </div>
+
+            <!-- Card 2: Instagram -->
+            <div class="bg-cardBg border border-white/5 rounded-xl p-6 glow-border transition-all duration-300 group cursor-pointer">
+                <div class="text-gray-500 text-[10px] tracking-wider uppercase font-bold mb-1">Instagram</div>
+                <h3 class="text-white font-bold text-lg group-hover:text-neonCyan transition-colors">@your.handle</h3>
+                <p class="text-xs text-gray-400 mt-2 leading-relaxed">Behind-the-scenes, visual clips, everyday lifestyle snapshots.</p>
+            </div>
+
+            <!-- Card 3: Discord -->
+            <div class="bg-cardBg border border-white/5 rounded-xl p-6 glow-border transition-all duration-300 group cursor-pointer">
+                <div class="text-gray-500 text-[10px] tracking-wider uppercase font-bold mb-1">Discord</div>
+                <h3 class="text-white font-bold text-lg group-hover:text-neonCyan transition-colors">The Community</h3>
+                <p class="text-xs text-gray-400 mt-2 leading-relaxed">Join the central server to hang out, co-work, and game together.</p>
+            </div>
+        </div>
+    </main>
+
+    <!-- INTERACTIVE MINI-GAME SECTION -->
+    <section id="game-section" class="max-w-xl mx-auto px-6 py-12">
+        <div class="text-center mb-6">
+            <span class="text-[10px] tracking-widest text-neonPurple font-bold uppercase block mb-1">Interactive Arcade</span>
+            <h2 class="text-2xl font-extrabold tracking-tight">Flappy Arcade Mini-Game</h2>
+            <p class="text-xs text-gray-400 mt-1">Tap canvas window or press <kbd class="bg-white/10 px-1 rounded text-white">Spacebar</kbd> to flap</p>
+        </div>
+
+        <!-- Canvas Container Box -->
+        <div class="relative bg-cardBg border border-white/10 rounded-2xl p-4 overflow-hidden shadow-2xl flex flex-col items-center">
+            <canvas id="gameCanvas" width="400" height="400" class="bg-black/40 rounded-xl cursor-pointer w-full border border-white/5 max-w-full"></canvas>
+            
+            <!-- Game Over & High Score Panel -->
+            <div class="w-full flex justify-between items-center mt-4 px-2 text-xs font-mono tracking-wider">
+                <div>SCORE: <span id="currentScore" class="text-neonCyan font-bold">0</span></div>
+                <div>BEST record: <span id="bestScore" class="text-neonPurple font-bold">0</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER SITE MAP MAP -->
+    <footer class="border-t border-white/5 bg-cardBg/30 mt-20 px-6 py-12 text-xs text-gray-500">
+        <div class="max-w-5xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-8">
+            <div>
+                <h4 class="text-white font-bold uppercase tracking-wider mb-3">About</h4>
+                <p class="leading-relaxed pr-4">Crafting responsive design interfaces and custom community systems from scratch.</p>
+            </div>
+            <div>
+                <h4 class="text-white font-bold uppercase tracking-wider mb-3">Socials</h4>
+                <ul class="space-y-2">
+                    <li><a href="#" class="hover:text-neonCyan">YouTube Channel</a></li>
+                    <li><a href="#" class="hover:text-neonCyan">Discord Hub</a></li>
+                    <li><a href="#" class="hover:text-neonCyan">Instagram Feed</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-white font-bold uppercase tracking-wider mb-3">Our Core Assets</h4>
+                <ul class="space-y-2">
+                    <li>&bull; Responsive Systems</li>
+                    <li>&bull; Game Engine Architectures</li>
+                    <li>&bull; Discord Plugin Support</li>
+                </ul>
+            </div>
+            <div class="flex flex-col justify-between">
+                <div>
+                    <h4 class="text-white font-bold uppercase tracking-wider mb-3">Contact</h4>
+                    <p>hello@yourdomain.com</p>
+                </div>
+                <p class="text-[10px] mt-4">&copy; 2026 Your Brand. Built with Canvas & Tailwind.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- MINI-GAME ENGINE ENGINE JAVASCRIPT -->
+    <script>
+        const canvas = document.getElementById('gameCanvas');
+        const ctx = canvas.getContext('2d');
+        const scoreEl = document.getElementById('currentScore');
+        const bestEl = document.getElementById('bestScore');
+
+        // Game Configuration Properties
+        let birdY = 200;
+        let velocity = 0;
+        let gravity = 0.25;
+        let jumpPower = -5.5;
+        let pipes = [];
+        let score = 0;
+        let bestScore = 0;
+        let isGameOver = false;
+        let gameStarted = false;
+
+        function initGame() {
+            birdY = 200;
+            velocity = 0;
+            pipes = [];
+            score = 0;
+            scoreEl.innerText = score;
+            isGameOver = false;
+        }
+
+        function triggerFlap() {
+            if (!gameStarted) {
+                gameStarted = true;
+                initGame();
+            }
+            if (isGameOver) {
+                initGame();
+                return;
+            }
+            velocity = jumpPower;
+        }
+
+        // Handle Jump Input States
+        window.addEventListener('keydown', (e) => {
+            if (e.code === 'Space') {
+                e.preventDefault();
+                triggerFlap();
+            }
+        });
+        canvas.addEventListener('touchstart', (e) => {
+            e.preventDefault();
+            triggerFlap();
+        });
+        canvas.addEventListener('mousedown', triggerFlap);
+
+        function updateAndRenderLoop() {
+            // Draw Clean Screen Base
+            ctx.fillStyle = '#0a0a0c';
+            ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+            // Background Decorative Star Space Particles
+            ctx.fillStyle = 'rgba(255,255,255,0.15)';
+            ctx.fillRect(80, 60, 2, 2);
+            ctx.fillRect(250, 140, 3, 3);
+            ctx.fillRect(180, 300, 2, 2);
+
+            if (!gameStarted) {
+                ctx.fillStyle = '#ffffff';
+                ctx.font = 'bold 14px monospace';
+                ctx.textAlign = 'center';
+                ctx.fillText('CLICK / TAP CANVAS TO START', canvas.width / 2, canvas.height / 2);
+                requestAnimationFrame(updateAndRenderLoop);
+                return;
+            }
+
+            // Apply Engine Gravity Velocity Forces
+            velocity += gravity;
+            birdY += velocity;
+
+            // Collision boundary checks (Ceiling & Floor)
+            if (birdY > canvas.height - 15 || birdY < 0) {
+                isGameOver = true;
+            }
+
+            // Draw Custom Circle Avatar Character Block
+            ctx.shadowBlur = 15;
+            ctx.shadowColor = '#00f2fe';
+            ctx.fillStyle = '#00f2fe';
+            ctx.beginPath();
+            ctx.arc(60, birdY, 12, 0, Math.PI * 2);
+            ctx.fill();
+            ctx.shadowBlur = 0; // Clear shadow buffer state
+
+            // Generate Dynamic Obstacle Pipelines
+            if (pipes.length === 0 || pipes[pipes.length - 1].x < canvas.width - 150) {
+                let gapHeight = 110;
+                let topPipeHeight = Math.floor(Math.random() * (canvas.height - gapHeight - 80)) + 40;
+                pipes.push({
+                    x: canvas.width,
+                    top: topPipeHeight,
+                    bottom: canvas.height - topPipeHeight - gapHeight,
+                    passed: false
+                });
+            }
+
+            // Process Pipelines Logic
+            for (let i = pipes.length - 1; i >= 0; i--) {
+                pipes[i].x -= 2; // Moving horizontal velocity speed
+
+                // Neon Colored Column Blocks Layout
+                ctx.fillStyle = '#1e1e24';
+                ctx.strokeStyle = '#4facfe';
+                ctx.lineWidth = 2;
+
+                // Draw Top Pipe Column
+                ctx.fillRect(pipes[i].x, 0, 40, pipes[i].top);
+                ctx.strokeRect(pipes[i].x, -5, 40, pipes[i].top + 5);
+
+                // Draw Bottom Pipe Column
+                ctx.fillRect(pipes[i].x, canvas.height - pipes[i].bottom, 40, pipes[i].bottom);
+                ctx.strokeRect(pipes[i].x, canvas.height - pipes[i].bottom, 40, pipes[i].bottom + 5);
+
+                // Check Exact Solid Box Collisions Rules
+                if (
+                    60 + 12 > pipes[i].x && 60 - 12 < pipes[i].x + 40 &&
+                    (birdY - 12 < pipes[i].top || birdY + 12 > canvas.height - pipes[i].bottom)
+                ) {
+                    isGameOver = true;
+                }
+
+                // Increment Active Match Match Records 
+                if (!pipes[i].passed && pipes[i].x + 40 < 60) {
+                    pipes[i].passed = true;
+                    score++;
+                    scoreEl.innerText = score;
+                    if (score > bestScore) {
+                        bestScore = score;
+                        bestEl.innerText = bestScore;
+                    }
+                }
+
+                // Delete items clean out of bounds
+                if (pipes[i].x + 40 < 0) {
+                    pipes[i].splice(i, 1);
+                }
+            }
+
+            // If Game Is Over Status Panel Output
+            if (isGameOver) {
+                ctx.fillStyle = 'rgba(0, 0, 0, 0.75)';
+                ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+                ctx.fillStyle = '#ef4444';
+                ctx.font = 'bold 20px monospace';
+                ctx.textAlign = 'center';
+                ctx.fillText('GAME OVER', canvas.width / 2, canvas.height / 2 - 10);
+
+                ctx.fillStyle = '#ffffff';
+                ctx.font = '12px monospace';
+                ctx.fillText('TAP TO RETRY MATCH', canvas.width / 2, canvas.height / 2 + 20);
+            }
+
+            requestAnimationFrame(updateAndRenderLoop);
+        }
+
+        // Launch Game Loop Engine Execution On Document Setup
+        updateAndRenderLoop();
+    </script>
+</body>
+</html>
